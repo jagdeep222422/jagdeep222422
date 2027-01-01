@@ -20,6 +20,10 @@
     <img src="https://img.shields.io/badge/Live_Portfolio-2dd4bf?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" />
   </a>
   &nbsp;
+  <a href="https://jagdeep222422.github.io/Resume_jagdeep_kumar_mahto.pdf">
+    <img src="https://img.shields.io/badge/Resume_PDF-0f766e?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF" />
+  </a>
+  &nbsp;
   <a href="mailto:jagdeepa1047@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
