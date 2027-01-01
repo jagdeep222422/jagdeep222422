@@ -83,7 +83,7 @@ IT graduate and Software Developer with hands-on experience in **Python, Java, C
     </td>
   </tr>
   <tr>
-    <td width="20%" valign="top"><b>11/2024 – 11/2025</b></td>
+    <td width="20%" valign="top"><b>12/2024 – 12/2025</b></td>
     <td>
       <b>Trainee, Data Analytics & Intelligence</b> — <i>Wipro Limited</i><br/>
       Bangalore, India<br/>
