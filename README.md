@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0d9488,35:0284c7,70:6366f1,100:a855f7&height=220&section=header&text=Jagdeep%20Kumar%20Mahto&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Data%20%26%20ETL%20Engineer%20%7C%20Cloud%20Analytics&descFontSize=20&descAlignY=60&descAlign=50" width="100%" />
 
 <!-- Animated Typing Subtitle -->
-<a href="https://me.jagdeepa1047.workers.dev/">
+<a href="https://jagdeep.jagdeepa1047.workers.dev/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=2DD4BF&center=true&vCenter=true&width=800&lines=Software+Developer+at+Cadmaxx+(Client%3A+LRDE%2C+DRDO);ETL+%26+Cloud+Data+Engineer+%7C+Snowflake+%C2%B7+dbt+%C2%B7+Talend+%C2%B7+Power+BI;Cross-Platform+Engineer+%7C+C%2FC%2B%2B+%C2%B7+Qt+%C2%B7+Python+%C2%B7+SQL;Ex-Wipro+(Data+Analytics+%26+Intelligence)+%C2%B7+Ex-DRDO+CABS;GCP+Cloud+Engineer+%C2%B7+Azure+Fundamentals+%C2%B7+Snowflake+Certified" alt="Typing SVG" />
 </a>
 
@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://me.jagdeepa1047.workers.dev/">
+  <a href="https://jagdeep.jagdeepa1047.workers.dev/">
     <img src="https://img.shields.io/badge/Live_Portfolio-2dd4bf?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" />
   </a>
   &nbsp;
@@ -352,7 +352,7 @@ Open to collaborations on scalable data engineering pipelines, cross-platform so
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 &nbsp;
-<a href="https://me.jagdeepa1047.workers.dev/">
+<a href="https://jagdeep.jagdeepa1047.workers.dev/">
   <img src="https://img.shields.io/badge/Live_Portfolio-14B8A6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" />
 </a>
 &nbsp;
