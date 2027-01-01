@@ -296,7 +296,7 @@ IT graduate and Software Developer with hands-on experience in **Python, Java, C
       <i>B P Poddar Institute of Management and Technology</i>, Kolkata, West Bengal
     </td>
     <td width="25%" align="right">
-      <b>10/2020 – 07/2024</b><br/>
+      <b>11/2020 – 07/2024</b><br/>
       <code>CGPA: 7.98 / 10.0</code>
     </td>
   </tr>
