@@ -101,7 +101,7 @@ IT graduate and Software Developer with hands-on experience in **Python, Java, C
     </td>
   </tr>
   <tr>
-    <td width="20%" valign="top"><b>01/2024 – 02/2024</b></td>
+    <td width="20%" valign="top"><b>01/2024 – 01/2024</b><br/><i>(4 weeks)</i></td>
     <td>
       <b>Intern, Centre for Airborne Systems (CABS)</b> — <i>DRDO</i><br/>
       Bengaluru, Karnataka<br/>
