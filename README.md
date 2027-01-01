@@ -123,14 +123,20 @@ IT graduate and Software Developer with hands-on experience in **Python, Java, C
 
 <div align="center">
 
-| Certification | Issuer / Credential | Badge |
-|:---|:---:|:---:|
-| **Snowflake Associate** | Snowflake | ![Snowflake](https://img.shields.io/badge/Snowflake_Associate-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white) |
-| **Associate Cloud Engineer** | Google Cloud (GCP) | ![GCP](https://img.shields.io/badge/GCP_Associate_Cloud_Engineer-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) |
-| **Azure Fundamentals (AZ-900)** | Microsoft Certified | ![Azure](https://img.shields.io/badge/Azure_Fundamentals-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white) |
-| **Power BI Data Analyst** | Microsoft Certified / Power BI | ![Power BI](https://img.shields.io/badge/Power_BI_Data_Analyst-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) |
-| **dbt Fundamentals** | dbt Labs | ![dbt](https://img.shields.io/badge/dbt_Fundamentals-FF694B?style=for-the-badge&logo=dbt&logoColor=white) |
-| **Qlik Replicate** | Qlik | ![Qlik](https://img.shields.io/badge/Qlik_Replicate-009845?style=for-the-badge&logo=qlik&logoColor=white) |
+| Certification | Issuer | Validity | Badge |
+|:---|:---:|:---:|:---:|
+| **Professional Data Engineer** | Google Cloud (GCP) | 2025–2027 | ![GCP PDE](https://img.shields.io/badge/GCP_Pro_Data_Engineer-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) |
+| **Associate Cloud Engineer** | Google Cloud (GCP) | 2025–2028 | ![GCP ACE](https://img.shields.io/badge/GCP_Associate_Cloud_Engineer-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) |
+| **Databricks Certified Data Engineer Associate** | Databricks | 2025–2027 | ![Databricks](https://img.shields.io/badge/Databricks_Data_Engineer-FF3621?style=for-the-badge&logo=databricks&logoColor=white) |
+| **SnowPro Associate: Platform** | Snowflake | 2025–2027 | ![Snowflake](https://img.shields.io/badge/SnowPro_Associate-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white) |
+| **Power BI Data Analyst Associate** | Microsoft | 2025–2027 | ![Power BI](https://img.shields.io/badge/Power_BI_Data_Analyst-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) |
+| **Azure Data Fundamentals (DP-900)** | Microsoft | 2025 | ![DP-900](https://img.shields.io/badge/Azure_Data_Fundamentals-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white) |
+| **Azure Fundamentals (AZ-900)** | Microsoft | 2025 | ![AZ-900](https://img.shields.io/badge/Azure_Fundamentals-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white) |
+| **dbt Fundamentals** | dbt Labs | 2025 | ![dbt](https://img.shields.io/badge/dbt_Fundamentals-FF694B?style=for-the-badge&logo=dbt&logoColor=white) |
+| **Qlik Sense Business Analyst** | Qlik | 2026–2028 | ![Qlik Sense](https://img.shields.io/badge/Qlik_Sense_Analyst-009845?style=for-the-badge&logo=qlik&logoColor=white) |
+| **Qlik Talend Core Data Integration Developer** | Qlik | 2025–2027 | ![Talend](https://img.shields.io/badge/Talend_Core_Developer-FF5D5B?style=for-the-badge&logo=talend&logoColor=white) |
+| **Qlik Replicate** | Qlik | 2025–2027 | ![Qlik Replicate](https://img.shields.io/badge/Qlik_Replicate-009845?style=for-the-badge&logo=qlik&logoColor=white) |
+| **Matillion ETL Certifications (5)** | Matillion Academy | 2025 | ![Matillion](https://img.shields.io/badge/Matillion_ETL_x5-1D2B3A?style=for-the-badge) |
 
 </div>
 
